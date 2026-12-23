@@ -10,12 +10,14 @@ script/source = "extends Area2D
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group(\"player\"):
 		body.potions += 1
+		queue_free()
 "
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_qr5sa"]
 radius = 56.0
 
 [node name="Area2D" type="Area2D" unique_id=404230417]
+scale = Vector2(0.5, 0.5)
 script = SubResource("GDScript_afmmk")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1722895322]

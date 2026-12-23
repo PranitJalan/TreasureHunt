@@ -6,6 +6,7 @@ extends CharacterBody2D
 @export var gravity := 200
 @export var jump_strength := 400
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
+@onready var label: Label = $CanvasLayer/MarginContainer/HBoxContainer/Label
 
 var direction := 1
 var jump := false
@@ -17,6 +18,7 @@ func _ready() -> void:
 func die():
 	position = spawn
 func _physics_process(delta: float) -> void:
+	label.text = str(potions) + "/" + "10"
 	get_input()
 	move(delta)
 	move_and_slide()
