@@ -109,7 +109,6 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="TextureRect2" type="TextureRect" parent="CanvasLayer" unique_id=1708169794]
-visible = false
 offset_left = 247.5
 offset_top = 330.0
 offset_right = 904.5

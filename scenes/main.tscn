@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://dfdpc65qxhmib"]
+
+[ext_resource type="Texture2D" uid="uid://bwgmb6ufdlusq" path="res://assets/2D Fantasy Platformer Pack/GUI/Boards/big_menu_board_1.png" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://c51oug80g2dk8" path="res://assets/2D Fantasy Platformer Pack/GUI/Headers/menu_header_2.png" id="2_0wfyh"]
+[ext_resource type="Texture2D" uid="uid://beyw3k1nr3ngx" path="res://assets/2D Fantasy Platformer Pack/GUI/Boards/big_menu_board_2.png" id="3_sugp2"]
+[ext_resource type="Texture2D" uid="uid://d3hxy8pj4gdn7" path="res://assets/2D Fantasy Platformer Pack/GUI/Buttons/menu_button_2.png" id="4_jyhfs"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jyhfs"]
+texture = ExtResource("4_jyhfs")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tbgi4"]
+texture = ExtResource("4_jyhfs")
+expand_margin_left = 10.0
+expand_margin_top = 10.0
+expand_margin_right = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tefeu"]
+texture = ExtResource("4_jyhfs")
+texture_margin_left = 10.0
+texture_margin_top = 10.0
+texture_margin_right = 10.0
+texture_margin_bottom = 10.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_o6xl0"]
+texture = ExtResource("4_jyhfs")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tipki"]
+texture = ExtResource("4_jyhfs")
+expand_margin_left = 10.0
+expand_margin_top = 10.0
+expand_margin_right = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_85g3d"]
+texture = ExtResource("4_jyhfs")
+texture_margin_left = 10.0
+texture_margin_top = 10.0
+texture_margin_right = 10.0
+texture_margin_bottom = 10.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_choun"]
+texture = ExtResource("4_jyhfs")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ya4ey"]
+texture = ExtResource("4_jyhfs")
+expand_margin_left = 10.0
+expand_margin_top = 10.0
+expand_margin_right = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eb6dy"]
+texture = ExtResource("4_jyhfs")
+texture_margin_left = 10.0
+texture_margin_top = 10.0
+texture_margin_right = 10.0
+texture_margin_bottom = 10.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="Control" type="Control" unique_id=1288379457]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=511761685]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -96.0
+offset_right = 96.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_o5qli")
+expand_mode = 1
+
+[node name="MenuHeader2" type="TextureRect" parent="." unique_id=862599785]
+layout_mode = 0
+offset_left = 174.5
+offset_top = 16.0
+offset_right = 977.5
+offset_bottom = 230.0
+texture = ExtResource("2_0wfyh")
+
+[node name="Label" type="Label" parent="MenuHeader2" unique_id=645068280]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 102.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 72
+text = "TREASURE HUNT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MenuPanel" type="TextureRect" parent="." unique_id=1965826707]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 253.0
+offset_right = 899.4862
+offset_bottom = 1570.0024
+scale = Vector2(1.2475675, 0.2817003)
+texture = ExtResource("3_sugp2")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2081699527]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -173.0
+offset_top = 291.0
+offset_right = 171.0
+offset_bottom = -74.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=857174473]
+layout_mode = 2
+theme_override_constants/separation = 39
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer" unique_id=647515989]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 27
+theme_override_styles/normal = SubResource("StyleBoxTexture_jyhfs")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_tbgi4")
+theme_override_styles/hover = SubResource("StyleBoxTexture_tefeu")
+text = "PLAY"
+
+[node name="Button2" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1011603958]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 27
+theme_override_styles/normal = SubResource("StyleBoxTexture_o6xl0")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_tipki")
+theme_override_styles/hover = SubResource("StyleBoxTexture_85g3d")
+text = "GUIDE"
+
+[node name="Button3" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1052077319]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 27
+theme_override_styles/normal = SubResource("StyleBoxTexture_choun")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ya4ey")
+theme_override_styles/hover = SubResource("StyleBoxTexture_eb6dy")
+text = "CREDITS"
