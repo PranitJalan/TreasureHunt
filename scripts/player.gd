@@ -9,7 +9,13 @@ extends CharacterBody2D
 
 var direction := 1
 var jump := false
+var spawn
 
+func _ready() -> void:
+	spawn = position
+	
+func die():
+	position = spawn
 func _physics_process(delta: float) -> void:
 	get_input()
 	move(delta)

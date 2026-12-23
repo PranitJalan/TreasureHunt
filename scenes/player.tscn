@@ -69,8 +69,11 @@ texture_margin_bottom = 10.0
 axis_stretch_horizontal = 2
 axis_stretch_vertical = 2
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1628805253]
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1628805253 groups=["player"]]
 script = ExtResource("1_3vyb7")
+friction = 450
+gravity = 600
+jump_strength = 350
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=956431850]
 sprite_frames = SubResource("SpriteFrames_qr5sa")
@@ -106,6 +109,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="TextureRect2" type="TextureRect" parent="CanvasLayer" unique_id=1708169794]
+visible = false
 offset_left = 247.5
 offset_top = 330.0
 offset_right = 904.5
