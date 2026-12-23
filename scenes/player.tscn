@@ -69,6 +69,17 @@ texture_margin_bottom = 10.0
 axis_stretch_horizontal = 2
 axis_stretch_vertical = 2
 
+[sub_resource type="GDScript" id="GDScript_jyhfs"]
+script/source = "extends Button
+
+
+
+func _on_pressed() -> void:
+	Engine.time_scale = 1
+	get_tree().change_scene_to_file(\"res://scenes/main.tscn\")
+	
+"
+
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1628805253 groups=["player"]]
 script = ExtResource("1_3vyb7")
 friction = 450
@@ -109,6 +120,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="TextureRect2" type="TextureRect" parent="CanvasLayer" unique_id=1708169794]
+visible = false
 offset_left = 247.5
 offset_top = 330.0
 offset_right = 904.5
@@ -134,6 +146,7 @@ theme_override_styles/normal = SubResource("StyleBoxTexture_jej6c")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_f1ej7")
 theme_override_styles/hover = SubResource("StyleBoxTexture_oprun")
 text = "MAIN MENU"
+script = SubResource("GDScript_jyhfs")
 
 [node name="Button3" type="Button" parent="CanvasLayer/TextureRect2/MarginContainer/VBoxContainer" unique_id=87712430]
 custom_minimum_size = Vector2(0, 40)
@@ -141,12 +154,7 @@ layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxTexture_jej6c")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_f1ej7")
 theme_override_styles/hover = SubResource("StyleBoxTexture_oprun")
-text = "SETTINGS"
+text = "RESUME GAME"
 
-[node name="Button2" type="Button" parent="CanvasLayer/TextureRect2/MarginContainer/VBoxContainer" unique_id=1209068675]
-custom_minimum_size = Vector2(0, 40)
-layout_mode = 2
-theme_override_styles/normal = SubResource("StyleBoxTexture_jej6c")
-theme_override_styles/pressed = SubResource("StyleBoxTexture_f1ej7")
-theme_override_styles/hover = SubResource("StyleBoxTexture_oprun")
-text = "SHOP"
+[connection signal="pressed" from="CanvasLayer/TextureRect2/MarginContainer/VBoxContainer/Button4" to="CanvasLayer/TextureRect2/MarginContainer/VBoxContainer/Button4" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/TextureRect2/MarginContainer/VBoxContainer/Button3" to="CanvasLayer" method="_on_button_3_pressed"]

@@ -24,6 +24,16 @@ texture_margin_bottom = 10.0
 axis_stretch_horizontal = 2
 axis_stretch_vertical = 2
 
+[sub_resource type="GDScript" id="GDScript_jyhfs"]
+script/source = "extends Button
+
+
+
+
+func _on_pressed() -> void:
+	get_tree().change_scene_to_file(\"res://scenes/level.tscn\")
+"
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_o6xl0"]
 texture = ExtResource("4_jyhfs")
 
@@ -137,6 +147,7 @@ theme_override_styles/normal = SubResource("StyleBoxTexture_jyhfs")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_tbgi4")
 theme_override_styles/hover = SubResource("StyleBoxTexture_tefeu")
 text = "PLAY"
+script = SubResource("GDScript_jyhfs")
 
 [node name="Button2" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1011603958]
 custom_minimum_size = Vector2(0, 60)
@@ -155,3 +166,5 @@ theme_override_styles/normal = SubResource("StyleBoxTexture_choun")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_ya4ey")
 theme_override_styles/hover = SubResource("StyleBoxTexture_eb6dy")
 text = "CREDITS"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Button" to="MarginContainer/VBoxContainer/Button" method="_on_pressed"]

@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="TreasureHunt"
-run/main_scene="uid://bffs0yqr2jdrx"
+run/main_scene="uid://dfdpc65qxhmib"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

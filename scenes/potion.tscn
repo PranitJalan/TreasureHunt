@@ -2,7 +2,27 @@
 
 [ext_resource type="Texture2D" uid="uid://bulhbhvxl13ei" path="res://assets/2D Fantasy Platformer Pack/GUI/Icons/potion_bottle_icon_1.png" id="1_ym5ma"]
 
+[sub_resource type="GDScript" id="GDScript_afmmk"]
+script/source = "extends Area2D
+
+
+
+func _on_body_entered(body: Node2D) -> void:
+	if body.is_in_group(\"player\"):
+		body.potions += 1
+"
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qr5sa"]
+radius = 56.0
+
 [node name="Area2D" type="Area2D" unique_id=404230417]
+script = SubResource("GDScript_afmmk")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1722895322]
 texture = ExtResource("1_ym5ma")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1442941184]
+position = Vector2(-2, 29)
+shape = SubResource("CircleShape2D_qr5sa")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

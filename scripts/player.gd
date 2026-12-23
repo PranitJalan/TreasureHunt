@@ -10,7 +10,7 @@ extends CharacterBody2D
 var direction := 1
 var jump := false
 var spawn
-
+var potions = 0
 func _ready() -> void:
 	spawn = position
 	
