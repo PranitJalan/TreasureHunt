@@ -1849,4 +1849,7 @@ position = Vector2(836, 42)
 [node name="Area2D4" parent="." unique_id=151727356 instance=ExtResource("11_t1rx8")]
 position = Vector2(443, 33)
 
+[node name="Area2D5" parent="." unique_id=1201992020 instance=ExtResource("10_olg7q")]
+position = Vector2(656, 23)
+
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]

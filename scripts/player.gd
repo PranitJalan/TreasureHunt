@@ -8,12 +8,13 @@ extends CharacterBody2D
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var label: Label = $CanvasLayer/MarginContainer/HBoxContainer/Label
 @onready var label_2: Label = $CanvasLayer/MarginContainer2/HBoxContainer/Label
+@onready var canvas_layer: CanvasLayer = $CanvasLayer
 
 var direction := 1
 var jump := false
 var spawn
 var potions = 0
-var max_potions = 5
+var max_potions = 2
 var swords = 0
 func _ready() -> void:
 	spawn = position
@@ -23,10 +24,13 @@ func die():
 func _physics_process(delta: float) -> void:
 	label.text = str(potions) + "/" + str(max_potions)
 	label_2.text = str(swords)
+	if max_potions <= potions:
+		canvas_layer.call_deferred("win")
 	get_input()
 	move(delta)
 	move_and_slide()
 	animate()
+
 
 func animate():
 	if velocity.x:
