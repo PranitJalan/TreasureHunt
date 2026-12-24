@@ -15,7 +15,8 @@
 [ext_resource type="Texture2D" uid="uid://dkuts0f2cqsfp" path="res://assets/2D Fantasy Platformer Pack/GUI/Buttons/menu_button_1.png" id="13_jej6c"]
 [ext_resource type="Texture2D" uid="uid://bwgmb6ufdlusq" path="res://assets/2D Fantasy Platformer Pack/GUI/Boards/big_menu_board_1.png" id="14_f1ej7"]
 [ext_resource type="Texture2D" uid="uid://beyw3k1nr3ngx" path="res://assets/2D Fantasy Platformer Pack/GUI/Boards/big_menu_board_2.png" id="15_oprun"]
-[ext_resource type="Texture2D" uid="uid://cpojjhwev45km" path="res://assets/2D Fantasy Platformer Pack/GUI/Menu Panels/menu_panel.png" id="16_a8ls1"]
+[ext_resource type="Texture2D" uid="uid://crk8lenfoyrjd" path="res://assets/2D Fantasy Platformer Pack/GUI/Icons/sword_icon.png" id="16_a8ls1"]
+[ext_resource type="Texture2D" uid="uid://dubc4y1einy11" path="res://assets/2D Fantasy Platformer Pack/GUI/Icon Buttons/back_button.png" id="17_qfm1y"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qr5sa"]
 animations = [{
@@ -83,6 +84,55 @@ func _on_pressed() -> void:
 	get_tree().change_scene_to_file(\"res://scenes/main.tscn\")
 	
 "
+
+[sub_resource type="GDScript" id="GDScript_afmmk"]
+script/source = "extends HBoxContainer
+
+@export var cost = 5
+@onready var label_2: Label = $Label2
+
+func _ready() -> void:
+	label_2.text = str(cost)
+"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_a8ls1"]
+load_path = "res://.godot/imported/menu_button_2.png-1367f89c985d0e86ac37004f1f0291cb.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qfm1y"]
+texture = SubResource("CompressedTexture2D_a8ls1")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fulsm"]
+load_path = "res://.godot/imported/menu_button_2.png-1367f89c985d0e86ac37004f1f0291cb.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4r5pv"]
+texture = SubResource("CompressedTexture2D_fulsm")
+expand_margin_left = 10.0
+expand_margin_top = 10.0
+expand_margin_right = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_60mlk"]
+load_path = "res://.godot/imported/menu_button_2.png-1367f89c985d0e86ac37004f1f0291cb.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i4ail"]
+texture = SubResource("CompressedTexture2D_60mlk")
+texture_margin_left = 10.0
+texture_margin_top = 10.0
+texture_margin_right = 10.0
+texture_margin_bottom = 10.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_60mlk"]
+texture = ExtResource("17_qfm1y")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fulsm"]
+texture = ExtResource("17_qfm1y")
+modulate_color = Color(0.20392157, 0.20392157, 0.20392157, 0.7647059)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4ni07"]
+texture = ExtResource("17_qfm1y")
+modulate_color = Color(0.30692267, 0.3069227, 0.3069227, 0.6156863)
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1628805253 groups=["player"]]
 script = ExtResource("1_3vyb7")
@@ -225,26 +275,78 @@ offset_bottom = 1562.0024
 scale = Vector2(1.2475675, 0.2817003)
 texture = ExtResource("15_oprun")
 
-[node name="MarginContainer" type="ScrollContainer" parent="CanvasLayer/CanvasLayer/TextureRect/MenuPanel" unique_id=1270044972]
+[node name="MarginContainer" type="ScrollContainer" parent="CanvasLayer/CanvasLayer/TextureRect" unique_id=1270044972]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 41.681114
-offset_top = 166.844
-offset_right = -44.88739
-offset_bottom = 2289.6677
+offset_left = 159.0
+offset_top = 346.0
+offset_right = -167.0
+offset_bottom = 2307.729
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/CanvasLayer/TextureRect/MenuPanel/MarginContainer" unique_id=1416957797]
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer" unique_id=1416957797]
 layout_mode = 2
+size_flags_stretch_ratio = 1.05
 
-[node name="TextureRect" type="TextureRect" parent="CanvasLayer/CanvasLayer/TextureRect/MenuPanel/MarginContainer/VBoxContainer" unique_id=1661689827]
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer" unique_id=47807171]
+layout_mode = 2
+script = SubResource("GDScript_afmmk")
+cost = 11
+
+[node name="Label" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer" unique_id=310010178]
+custom_minimum_size = Vector2(450, 0)
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_vertical = 3
+size_flags_vertical = 1
+theme_override_constants/line_spacing = 5
+theme_override_font_sizes/font_size = 26
+text = "JUMP HIGHER"
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer" unique_id=258159185]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "5"
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer" unique_id=484568248]
+layout_mode = 2
 texture = ExtResource("16_a8ls1")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="Control" type="Control" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer" unique_id=904918625]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+
+[node name="Button" type="Button" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer" unique_id=373540057]
+custom_minimum_size = Vector2(200, 10)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
+theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+text = "BUY"
+
+[node name="Label" type="Label" parent="CanvasLayer/CanvasLayer" unique_id=303249015]
+offset_left = 61.000004
+offset_top = 253.0
+offset_right = 1097.0
+offset_bottom = 296.0
+theme_override_font_sizes/font_size = 33
+text = "     POWER                                  COST                                  BUY"
+
+[node name="BackButton" type="Button" parent="CanvasLayer/CanvasLayer" unique_id=2097689170]
+offset_left = 10.0
+offset_top = 29.0
+offset_right = 112.0
+offset_bottom = 136.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_60mlk")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_fulsm")
+theme_override_styles/hover = SubResource("StyleBoxTexture_4ni07")
+expand_icon = true
 
 [connection signal="pressed" from="CanvasLayer/TextureRect2/MarginContainer/VBoxContainer/Button4" to="CanvasLayer/TextureRect2/MarginContainer/VBoxContainer/Button4" method="_on_pressed"]
 [connection signal="pressed" from="CanvasLayer/TextureRect2/MarginContainer/VBoxContainer/Button3" to="CanvasLayer" method="_on_button_3_pressed"]
