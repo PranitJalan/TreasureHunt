@@ -6,6 +6,7 @@ var menu = false
 func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("ui_cancel"):
 		huhu()
+@onready var label: Label = $TextureRect/Label
 
 func huhu():
 	if not menu:
@@ -26,6 +27,11 @@ func huhu():
 
 func _on_button_3_pressed() -> void:
 	huhu()
+@onready var button_3: Button = $TextureRect2/MarginContainer/VBoxContainer/Button3
+@onready var button_5: Button = $TextureRect2/MarginContainer/VBoxContainer/Button5
 
 func win():
+	label.text = "YOU WIN"
+	button_3.visible = false
+	button_5.visible = false
 	huhu()

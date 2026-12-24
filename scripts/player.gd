@@ -16,6 +16,7 @@ var spawn
 var potions = 0
 var max_potions = 2
 var swords = 0
+var done = false
 func _ready() -> void:
 	spawn = position
 	
@@ -24,7 +25,8 @@ func die():
 func _physics_process(delta: float) -> void:
 	label.text = str(potions) + "/" + str(max_potions)
 	label_2.text = str(swords)
-	if max_potions <= potions:
+	if max_potions <= potions and not done:
+		done = true
 		canvas_layer.call_deferred("win")
 	get_input()
 	move(delta)
