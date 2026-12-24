@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://7xey20brfopc" path="res://assets/2D Fantasy Platformer Pack/Backgrounds/Jungle/5.png" id="6_64w2a"]
 [ext_resource type="Texture2D" uid="uid://dqg0xrmus8yj5" path="res://assets/2D Fantasy Platformer Pack/Backgrounds/Jungle/clouds.png" id="7_fpun6"]
 [ext_resource type="PackedScene" uid="uid://dcgnt0led22t0" path="res://scenes/potion.tscn" id="10_olg7q"]
+[ext_resource type="PackedScene" uid="uid://cxethqlkm6avj" path="res://scenes/sword.tscn" id="11_t1rx8"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2r41h"]
 texture = ExtResource("1_w8frs")
@@ -1841,5 +1842,11 @@ shape = SubResource("WorldBoundaryShape2D_qr5sa")
 
 [node name="Area2D2" parent="." unique_id=404230417 instance=ExtResource("10_olg7q")]
 position = Vector2(987, 34)
+
+[node name="Area2D3" parent="." unique_id=656267833 instance=ExtResource("11_t1rx8")]
+position = Vector2(836, 42)
+
+[node name="Area2D4" parent="." unique_id=151727356 instance=ExtResource("11_t1rx8")]
+position = Vector2(443, 33)
 
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]

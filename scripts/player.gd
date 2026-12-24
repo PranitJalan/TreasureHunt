@@ -7,18 +7,22 @@ extends CharacterBody2D
 @export var jump_strength := 400
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var label: Label = $CanvasLayer/MarginContainer/HBoxContainer/Label
+@onready var label_2: Label = $CanvasLayer/MarginContainer2/HBoxContainer/Label
 
 var direction := 1
 var jump := false
 var spawn
 var potions = 0
+var max_potions = 5
+var swords = 0
 func _ready() -> void:
 	spawn = position
 	
 func die():
 	position = spawn
 func _physics_process(delta: float) -> void:
-	label.text = str(potions) + "/" + "10"
+	label.text = str(potions) + "/" + str(max_potions)
+	label_2.text = str(swords)
 	get_input()
 	move(delta)
 	move_and_slide()
@@ -36,6 +40,7 @@ func animate():
 
 
 func get_input():
+	@warning_ignore("narrowing_conversion")
 	direction = Input.get_axis("left", "right")
 	if Input.is_action_just_pressed("jump"):
 		jump = true
