@@ -85,6 +85,15 @@ func _on_pressed() -> void:
 	
 "
 
+[sub_resource type="GDScript" id="GDScript_qfm1y"]
+script/source = "extends CanvasLayer
+
+
+
+func _on_back_button_pressed() -> void:
+	visible = false
+"
+
 [sub_resource type="GDScript" id="GDScript_afmmk"]
 script/source = "extends HBoxContainer
 
@@ -122,6 +131,17 @@ texture_margin_right = 10.0
 texture_margin_bottom = 10.0
 axis_stretch_horizontal = 2
 axis_stretch_vertical = 2
+
+[sub_resource type="GDScript" id="GDScript_g25yp"]
+script/source = "extends Button
+@onready var character_body_2d: CharacterBody2D = $\"../../../../../../..\"
+
+
+
+
+func _on_pressed() -> void:
+	character_body_2d.die()
+"
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_60mlk"]
 texture = ExtResource("17_qfm1y")
@@ -229,6 +249,7 @@ text = "5/20"
 horizontal_alignment = 1
 
 [node name="CanvasLayer" type="CanvasLayer" parent="CanvasLayer" unique_id=1416845384]
+script = SubResource("GDScript_qfm1y")
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/CanvasLayer" unique_id=2017626868]
 anchors_preset = 15
@@ -290,6 +311,7 @@ grow_vertical = 2
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer" unique_id=1416957797]
 layout_mode = 2
 size_flags_stretch_ratio = 1.05
+theme_override_constants/separation = 16
 
 [node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer" unique_id=47807171]
 layout_mode = 2
@@ -329,6 +351,247 @@ theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
 theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
 text = "BUY"
+script = SubResource("GDScript_g25yp")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer" unique_id=1389260909]
+layout_mode = 2
+script = SubResource("GDScript_afmmk")
+cost = 11
+
+[node name="Label" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=721990027]
+custom_minimum_size = Vector2(450, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_constants/line_spacing = 5
+theme_override_font_sizes/font_size = 26
+text = "JUMP HIGHER"
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1701884875]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "5"
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=957693334]
+layout_mode = 2
+texture = ExtResource("16_a8ls1")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="Control" type="Control" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=310059914]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+
+[node name="Button" type="Button" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=453050749]
+custom_minimum_size = Vector2(200, 10)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
+theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+text = "BUY"
+script = SubResource("GDScript_g25yp")
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer" unique_id=2137599105]
+layout_mode = 2
+script = SubResource("GDScript_afmmk")
+cost = 11
+
+[node name="Label" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1748888587]
+custom_minimum_size = Vector2(450, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_constants/line_spacing = 5
+theme_override_font_sizes/font_size = 26
+text = "JUMP HIGHER"
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1772533588]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "5"
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1151482460]
+layout_mode = 2
+texture = ExtResource("16_a8ls1")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="Control" type="Control" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=213800116]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+
+[node name="Button" type="Button" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1476920409]
+custom_minimum_size = Vector2(200, 10)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
+theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+text = "BUY"
+script = SubResource("GDScript_g25yp")
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer" unique_id=1306883215]
+layout_mode = 2
+script = SubResource("GDScript_afmmk")
+cost = 11
+
+[node name="Label" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=645472789]
+custom_minimum_size = Vector2(450, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_constants/line_spacing = 5
+theme_override_font_sizes/font_size = 26
+text = "JUMP HIGHER"
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=1034445389]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "5"
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=1173565795]
+layout_mode = 2
+texture = ExtResource("16_a8ls1")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="Control" type="Control" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=590950359]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+
+[node name="Button" type="Button" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=728822853]
+custom_minimum_size = Vector2(200, 10)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
+theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+text = "BUY"
+script = SubResource("GDScript_g25yp")
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer" unique_id=1416877175]
+layout_mode = 2
+script = SubResource("GDScript_afmmk")
+cost = 11
+
+[node name="Label" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=260244003]
+custom_minimum_size = Vector2(450, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_constants/line_spacing = 5
+theme_override_font_sizes/font_size = 26
+text = "JUMP HIGHER"
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=367711001]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "5"
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=1141106811]
+layout_mode = 2
+texture = ExtResource("16_a8ls1")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="Control" type="Control" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=1676761457]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+
+[node name="Button" type="Button" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=1044198471]
+custom_minimum_size = Vector2(200, 10)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
+theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+text = "BUY"
+script = SubResource("GDScript_g25yp")
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer" unique_id=591597481]
+layout_mode = 2
+script = SubResource("GDScript_afmmk")
+cost = 11
+
+[node name="Label" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=888262590]
+custom_minimum_size = Vector2(450, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_constants/line_spacing = 5
+theme_override_font_sizes/font_size = 26
+text = "JUMP HIGHER"
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=1735983830]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "5"
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=894915247]
+layout_mode = 2
+texture = ExtResource("16_a8ls1")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="Control" type="Control" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=391713985]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+
+[node name="Button" type="Button" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=547487278]
+custom_minimum_size = Vector2(200, 10)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
+theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+text = "BUY"
+script = SubResource("GDScript_g25yp")
+
+[node name="HBoxContainer7" type="HBoxContainer" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer" unique_id=1100154455]
+layout_mode = 2
+script = SubResource("GDScript_afmmk")
+cost = 11
+
+[node name="Label" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer7" unique_id=49995411]
+custom_minimum_size = Vector2(450, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_constants/line_spacing = 5
+theme_override_font_sizes/font_size = 26
+text = "JUMP HIGHER"
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer7" unique_id=1551763063]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "5"
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer7" unique_id=2088928416]
+layout_mode = 2
+texture = ExtResource("16_a8ls1")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="Control" type="Control" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer7" unique_id=642346146]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+
+[node name="Button" type="Button" parent="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer7" unique_id=1240960470]
+custom_minimum_size = Vector2(200, 10)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
+theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+text = "BUY"
+script = SubResource("GDScript_g25yp")
 
 [node name="Label" type="Label" parent="CanvasLayer/CanvasLayer" unique_id=303249015]
 offset_left = 61.000004
@@ -350,3 +613,11 @@ expand_icon = true
 
 [connection signal="pressed" from="CanvasLayer/TextureRect2/MarginContainer/VBoxContainer/Button4" to="CanvasLayer/TextureRect2/MarginContainer/VBoxContainer/Button4" method="_on_pressed"]
 [connection signal="pressed" from="CanvasLayer/TextureRect2/MarginContainer/VBoxContainer/Button3" to="CanvasLayer" method="_on_button_3_pressed"]
+[connection signal="pressed" from="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer/Button" to="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer/Button" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer2/Button" to="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer2/Button" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer3/Button" to="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer3/Button" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer4/Button" to="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer4/Button" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer5/Button" to="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer5/Button" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer6/Button" to="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer6/Button" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer7/Button" to="CanvasLayer/CanvasLayer/TextureRect/MarginContainer/VBoxContainer/HBoxContainer7/Button" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/CanvasLayer/BackButton" to="CanvasLayer/CanvasLayer" method="_on_back_button_pressed"]
