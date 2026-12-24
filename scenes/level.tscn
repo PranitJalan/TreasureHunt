@@ -1852,4 +1852,25 @@ position = Vector2(443, 33)
 [node name="Area2D5" parent="." unique_id=1201992020 instance=ExtResource("10_olg7q")]
 position = Vector2(656, 23)
 
+[node name="Area2D6" parent="." unique_id=1279768662 instance=ExtResource("11_t1rx8")]
+position = Vector2(426, 12)
+
+[node name="Area2D7" parent="." unique_id=1778323941 instance=ExtResource("11_t1rx8")]
+position = Vector2(-127, 25)
+
+[node name="Area2D8" parent="." unique_id=352701947 instance=ExtResource("11_t1rx8")]
+position = Vector2(115, -91)
+
+[node name="Area2D9" parent="." unique_id=389174388 instance=ExtResource("11_t1rx8")]
+position = Vector2(141, 6)
+
+[node name="Area2D10" parent="." unique_id=1404708187 instance=ExtResource("11_t1rx8")]
+position = Vector2(-214, 15)
+
+[node name="Area2D11" parent="." unique_id=1996637417 instance=ExtResource("11_t1rx8")]
+position = Vector2(-114, -67)
+
+[node name="Area2D12" parent="." unique_id=1419826702 instance=ExtResource("11_t1rx8")]
+position = Vector2(187, -66)
+
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]

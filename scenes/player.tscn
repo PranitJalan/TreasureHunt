@@ -382,6 +382,7 @@ layout_mode = 2
 script = SubResource("GDScript_afmmk")
 cost = 2
 namee = "JUMP HIGHER"
+function = "higher"
 
 [node name="Label" type="Label" parent="CanvasLayer2/TextureRect/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=310010178]
 custom_minimum_size = Vector2(450, 0)
@@ -424,6 +425,7 @@ layout_mode = 2
 script = SubResource("GDScript_afmmk")
 cost = 2
 namee = "WALK FASTER"
+function = "faster"
 
 [node name="Label" type="Label" parent="CanvasLayer2/TextureRect/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=721990027]
 custom_minimum_size = Vector2(450, 0)
@@ -466,6 +468,7 @@ layout_mode = 2
 script = SubResource("GDScript_afmmk")
 cost = 3
 namee = "EXTRA ONE POTION"
+function = "pot"
 
 [node name="Label" type="Label" parent="CanvasLayer2/TextureRect/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1748888587]
 custom_minimum_size = Vector2(450, 0)
@@ -508,6 +511,7 @@ layout_mode = 2
 script = SubResource("GDScript_afmmk")
 cost = 3
 namee = "FALL SLOWLY"
+function = "santa"
 
 [node name="Label" type="Label" parent="CanvasLayer2/TextureRect/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=888262590]
 custom_minimum_size = Vector2(450, 0)
@@ -550,6 +554,7 @@ layout_mode = 2
 script = SubResource("GDScript_afmmk")
 cost = 3
 namee = "5 SWORDS OR NOTHING"
+function = "gamble_5"
 
 [node name="Label" type="Label" parent="CanvasLayer2/TextureRect/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=645472789]
 custom_minimum_size = Vector2(450, 0)
@@ -592,6 +597,7 @@ layout_mode = 2
 script = SubResource("GDScript_afmmk")
 cost = 4
 namee = "INFINITE FRICTION"
+function = "rougher"
 
 [node name="Label" type="Label" parent="CanvasLayer2/TextureRect/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer7" unique_id=49995411]
 custom_minimum_size = Vector2(450, 0)
@@ -633,6 +639,7 @@ script = SubResource("GDScript_g25yp")
 layout_mode = 2
 script = SubResource("GDScript_afmmk")
 namee = "10 SWORDS OR NOTHING"
+function = "gamble_10"
 
 [node name="Label" type="Label" parent="CanvasLayer2/TextureRect/MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=260244003]
 custom_minimum_size = Vector2(450, 0)
