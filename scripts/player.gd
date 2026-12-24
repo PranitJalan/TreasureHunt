@@ -14,7 +14,7 @@ var direction := 1
 var jump := false
 var spawn
 var potions = 0
-var max_potions = 2
+var max_potions = 4
 var swords = 0
 var done = false
 func _ready() -> void:
