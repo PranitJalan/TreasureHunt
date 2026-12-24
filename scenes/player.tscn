@@ -148,11 +148,29 @@ texture_margin_bottom = 10.0
 axis_stretch_horizontal = 2
 axis_stretch_vertical = 2
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qfm1y"]
+load_path = "res://.godot/imported/menu_button_2.png-1367f89c985d0e86ac37004f1f0291cb.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_a38lo"]
+texture = SubResource("CompressedTexture2D_qfm1y")
+modulate_color = Color(0.26666668, 0.26666668, 0.26666668, 0.7294118)
+
 [sub_resource type="GDScript" id="GDScript_g25yp"]
 script/source = "extends Button
 var function
+@onready var h_box_container: HBoxContainer = $\"..\"
+
+
+func _physics_process(delta: float) -> void:
+	if h_box_container.cost >  get_tree().get_first_node_in_group(\"player\").swords:
+		disabled = true
+	else:
+		disabled = false
 func _on_pressed() -> void:
-	get_tree().get_first_node_in_group(\"player\").call(function)
+	var player = get_tree().get_first_node_in_group(\"player\")
+	if h_box_container.cost <=  player.swords:
+		player.swords -= h_box_container.cost
+		player.call(function)
 "
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_60mlk"]
@@ -397,6 +415,7 @@ theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
 theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_a38lo")
 text = "BUY"
 script = SubResource("GDScript_g25yp")
 
@@ -438,6 +457,7 @@ theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
 theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_a38lo")
 text = "BUY"
 script = SubResource("GDScript_g25yp")
 
@@ -479,6 +499,7 @@ theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
 theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_a38lo")
 text = "BUY"
 script = SubResource("GDScript_g25yp")
 
@@ -520,6 +541,7 @@ theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
 theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_a38lo")
 text = "BUY"
 script = SubResource("GDScript_g25yp")
 
@@ -561,6 +583,7 @@ theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
 theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_a38lo")
 text = "BUY"
 script = SubResource("GDScript_g25yp")
 
@@ -602,6 +625,7 @@ theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
 theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_a38lo")
 text = "BUY"
 script = SubResource("GDScript_g25yp")
 
@@ -642,6 +666,7 @@ theme_override_font_sizes/font_size = 26
 theme_override_styles/normal = SubResource("StyleBoxTexture_qfm1y")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_4r5pv")
 theme_override_styles/hover = SubResource("StyleBoxTexture_i4ail")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_a38lo")
 text = "BUY"
 script = SubResource("GDScript_g25yp")
 
