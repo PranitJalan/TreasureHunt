@@ -308,6 +308,7 @@ horizontal_alignment = 1
 
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1416845384]
 layer = 2
+visible = false
 script = SubResource("GDScript_qfm1y")
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer2" unique_id=2017626868]
