@@ -53,6 +53,15 @@ texture_margin_bottom = 10.0
 axis_stretch_horizontal = 2
 axis_stretch_vertical = 2
 
+[sub_resource type="GDScript" id="GDScript_mah5v"]
+script/source = "extends Button
+
+
+
+func _on_pressed() -> void:
+	get_tree().change_scene_to_file(\"res://scenes/credits.tscn\")
+"
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_choun"]
 texture = ExtResource("4_jyhfs")
 
@@ -71,6 +80,15 @@ texture_margin_right = 10.0
 texture_margin_bottom = 10.0
 axis_stretch_horizontal = 2
 axis_stretch_vertical = 2
+
+[sub_resource type="GDScript" id="GDScript_idt34"]
+script/source = "extends Button
+
+
+
+func _on_pressed() -> void:
+	get_tree().change_scene_to_file(\"res://scenes/reallycredits.tscn\")
+"
 
 [node name="Control" type="Control" unique_id=1288379457]
 layout_mode = 3
@@ -157,6 +175,7 @@ theme_override_styles/normal = SubResource("StyleBoxTexture_o6xl0")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_tipki")
 theme_override_styles/hover = SubResource("StyleBoxTexture_85g3d")
 text = "GUIDE"
+script = SubResource("GDScript_mah5v")
 
 [node name="Button3" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1052077319]
 custom_minimum_size = Vector2(0, 60)
@@ -166,5 +185,8 @@ theme_override_styles/normal = SubResource("StyleBoxTexture_choun")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_ya4ey")
 theme_override_styles/hover = SubResource("StyleBoxTexture_eb6dy")
 text = "CREDITS"
+script = SubResource("GDScript_idt34")
 
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Button" to="MarginContainer/VBoxContainer/Button" method="_on_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Button2" to="MarginContainer/VBoxContainer/Button2" method="_on_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Button3" to="MarginContainer/VBoxContainer/Button3" method="_on_pressed"]

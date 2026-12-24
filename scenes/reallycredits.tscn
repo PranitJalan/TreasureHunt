@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://blb62uhtah4j3"]
+
+[ext_resource type="Texture2D" uid="uid://cpojjhwev45km" path="res://assets/2D Fantasy Platformer Pack/GUI/Menu Panels/menu_panel.png" id="1_dllw2"]
+[ext_resource type="Texture2D" uid="uid://dubc4y1einy11" path="res://assets/2D Fantasy Platformer Pack/GUI/Icon Buttons/back_button.png" id="2_idt34"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i6cqa"]
+texture = ExtResource("2_idt34")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xh2do"]
+texture = ExtResource("2_idt34")
+modulate_color = Color(0.20392157, 0.20392157, 0.20392157, 0.7647059)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5j71t"]
+texture = ExtResource("2_idt34")
+modulate_color = Color(0.30692267, 0.3069227, 0.3069227, 0.6156863)
+
+[sub_resource type="GDScript" id="GDScript_dllw2"]
+script/source = "extends Button
+
+
+
+func _on_pressed() -> void:
+	get_tree().change_scene_to_file(\"res://scenes/main.tscn\")
+"
+
+[node name="Control" type="Control" unique_id=935215667]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1369250321]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -9.0
+offset_top = -299.0
+offset_right = -9.0
+offset_bottom = 441.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_dllw2")
+
+[node name="Label" type="Label" parent="TextureRect" unique_id=1470680239]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 284.0
+offset_right = 1117.0
+offset_bottom = 450.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 100
+text = "CREDITS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=372826038]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 180.0
+offset_right = 1066.0
+offset_bottom = 481.0
+
+[node name="HBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1385481274]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer" unique_id=224116786]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "ASSETS BY SHEZI KHAN ON ITCH.IO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="MarginContainer/HBoxContainer" unique_id=1407508521]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "GAME ENGINE BY GODOT FOUNDATION"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/HBoxContainer" unique_id=1498237290]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "ATMOSPHERE FOR THE OXYGEN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="Button" parent="." unique_id=1205672480]
+layout_mode = 0
+offset_left = 62.0
+offset_top = 22.0
+offset_right = 169.0
+offset_bottom = 129.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_i6cqa")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_xh2do")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5j71t")
+expand_icon = true
+script = SubResource("GDScript_dllw2")
+
+[connection signal="pressed" from="BackButton" to="BackButton" method="_on_pressed"]
