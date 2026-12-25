@@ -425,7 +425,7 @@ scale = Vector2(2, 2)
 
 [node name="Parallax2D" type="Parallax2D" parent="Node2D" unique_id=1665903146]
 scroll_scale = Vector2(0, 1)
-repeat_size = Vector2(1280, 0)
+repeat_size = Vector2(1280, 700)
 repeat_times = 5
 
 [node name="Sprite2D" type="Sprite2D" parent="Node2D/Parallax2D" unique_id=1690845186]
@@ -433,7 +433,7 @@ texture = ExtResource("2_mx8sn")
 
 [node name="Parallax2D2" type="Parallax2D" parent="Node2D" unique_id=124519034]
 scroll_scale = Vector2(0.1, 1)
-repeat_size = Vector2(1280, 0)
+repeat_size = Vector2(1280, 700)
 repeat_times = 5
 
 [node name="Sprite2D" type="Sprite2D" parent="Node2D/Parallax2D2" unique_id=279198720]
@@ -441,7 +441,7 @@ texture = ExtResource("2_8c41q")
 
 [node name="Parallax2D3" type="Parallax2D" parent="Node2D" unique_id=1885514723]
 scroll_scale = Vector2(0.3, 1)
-repeat_size = Vector2(1280, 0)
+repeat_size = Vector2(1280, 700)
 repeat_times = 5
 
 [node name="Sprite2D" type="Sprite2D" parent="Node2D/Parallax2D3" unique_id=287971473]
@@ -449,7 +449,7 @@ texture = ExtResource("3_olg7q")
 
 [node name="Parallax2D4" type="Parallax2D" parent="Node2D" unique_id=635848597]
 scroll_scale = Vector2(0.5, 1)
-repeat_size = Vector2(1280, 0)
+repeat_size = Vector2(1280, 700)
 repeat_times = 5
 
 [node name="Sprite2D" type="Sprite2D" parent="Node2D/Parallax2D4" unique_id=475943006]
@@ -457,7 +457,7 @@ texture = ExtResource("4_t1rx8")
 
 [node name="Parallax2D5" type="Parallax2D" parent="Node2D" unique_id=433807324]
 scroll_scale = Vector2(0.6, 1)
-repeat_size = Vector2(1280, 0)
+repeat_size = Vector2(1280, 700)
 repeat_times = 5
 
 [node name="Sprite2D" type="Sprite2D" parent="Node2D/Parallax2D5" unique_id=1471864149]
@@ -465,7 +465,7 @@ texture = ExtResource("5_8iemx")
 
 [node name="Parallax2D6" type="Parallax2D" parent="Node2D" unique_id=1378685100]
 scroll_scale = Vector2(0.8, 1)
-repeat_size = Vector2(1280, 0)
+repeat_size = Vector2(1280, 700)
 repeat_times = 5
 
 [node name="Sprite2D" type="Sprite2D" parent="Node2D/Parallax2D6" unique_id=2133072801]
@@ -473,7 +473,7 @@ texture = ExtResource("6_64w2a")
 
 [node name="Parallax2D7" type="Parallax2D" parent="Node2D" unique_id=1682709515]
 scroll_scale = Vector2(0.9, 1)
-repeat_size = Vector2(1280, 0)
+repeat_size = Vector2(1280, 700)
 repeat_times = 5
 
 [node name="Sprite2D" type="Sprite2D" parent="Node2D/Parallax2D7" unique_id=1679734250]
