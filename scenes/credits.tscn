@@ -76,7 +76,7 @@ size_flags_horizontal = 3
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 28
+theme_override_font_sizes/font_size = 22
 text = "THIS IS A COMPREHESIVE GUIDE TO MY GAME TO ENSURE MY BAD GAME DESIGN CHOICE DO NOT AFFECT ANYONE-
 
 1. YOU CAN USE A VARIETY OF CONTROLS TO MOVE, WASD, ARROW KEYS AND SPACE
@@ -111,6 +111,8 @@ NOTES ABOUT THE LEVEL-
 20. IF YOU COLLECTED ALL 4 POTIONS WITHOUT BUYING THEM, YOU EXPLORED ALL THE PARTS ELSE NO.
 
 GOOD LUCK
+
+
 
 
 
